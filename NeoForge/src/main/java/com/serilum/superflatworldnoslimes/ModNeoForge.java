@@ -1,7 +1,7 @@
 package com.serilum.superflatworldnoslimes;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.superflatworldnoslimes.neoforge.events.NeoForgeSlimeEvent;
 import com.serilum.superflatworldnoslimes.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
