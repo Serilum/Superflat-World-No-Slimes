@@ -2,9 +2,7 @@ package com.serilum.superflatworldnoslimes;
 
 import com.natamus.collective.check.RegisterMod;
 import com.natamus.collective.check.ShouldLoadCheck;
-import com.serilum.superflatworldnoslimes.forge.events.ForgeSlimeEvent;
 import com.serilum.superflatworldnoslimes.util.Reference;
-import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
@@ -28,7 +26,7 @@ public class ModForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-		MinecraftForge.EVENT_BUS.register(ForgeSlimeEvent.class);
+
 	}
 
 	private static void setGlobalConstants() {
