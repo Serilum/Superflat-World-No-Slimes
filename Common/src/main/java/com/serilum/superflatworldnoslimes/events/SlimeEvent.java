@@ -1,22 +1,21 @@
 package com.serilum.superflatworldnoslimes.events;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.monster.Slime;
-import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.MobSpawnType;
 
 public class SlimeEvent {
-	public static boolean onWorldJoin(Level world, Entity entity) {
-		if (world.isClientSide) {
+	public static boolean onMobCheckSpawn(Mob mob, ServerLevel serverLevel, BlockPos spawnerPos, MobSpawnType spawnReason) {
+		if (!spawnReason.equals(MobSpawnType.NATURAL)) {
 			return true;
 		}
-		
-		ServerLevel serverworld = (ServerLevel)world;
-		
-		if (entity instanceof Slime) {
-			return !serverworld.getServer().getWorldData().isFlatWorld();
+
+		if (!mob.getType().equals(EntityType.SLIME)) {
+			return true;
 		}
-		
-		return true;
+
+		return !serverLevel.getServer().getWorldData().isFlatWorld();
 	}
 }
