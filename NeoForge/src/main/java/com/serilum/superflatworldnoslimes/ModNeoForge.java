@@ -2,9 +2,7 @@ package com.serilum.superflatworldnoslimes;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
-import com.serilum.superflatworldnoslimes.neoforge.events.NeoForgeSlimeEvent;
 import com.serilum.superflatworldnoslimes.util.Reference;
-import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLLoadCompleteEvent;
@@ -26,7 +24,7 @@ public class ModNeoForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-		NeoForge.EVENT_BUS.register(NeoForgeSlimeEvent.class);
+
 	}
 
 	private static void setGlobalConstants() {

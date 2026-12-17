@@ -2,12 +2,8 @@ package com.serilum.superflatworldnoslimes;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
-import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
-import com.serilum.superflatworldnoslimes.events.SlimeEvent;
 import com.serilum.superflatworldnoslimes.util.Reference;
 import net.fabricmc.api.ModInitializer;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.level.Level;
 
 public class ModFabric implements ModInitializer {
 	
@@ -26,9 +22,7 @@ public class ModFabric implements ModInitializer {
 	}
 
 	private void loadEvents() {
-		CollectiveEntityEvents.PRE_ENTITY_JOIN_WORLD.register((Level world, Entity entity) -> {
-			return SlimeEvent.onWorldJoin(world, entity);
-		});
+
 	}
 
 	private static void setGlobalConstants() {
